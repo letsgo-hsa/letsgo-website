@@ -4,7 +4,7 @@ The design of the new Let's Go website: page layouts, styles and design pictures
 
 ## What is here
 - `index.html` is the home page
-- `work-with-us.html` and `about-us.html` are the other pages
+- `about-us.html`, `work-with-us.html` and `stay-connected.html` are the other pages
 - `style.css` holds shared styles
 - `images/` holds the logo, book spines and reel covers
 
