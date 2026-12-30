@@ -6,11 +6,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #2A16
 .nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
 .pull{transition:transform .22s ease}.pull:hover,.pull:focus-visible{transform:translateX(-34px)}
 .row{transition:transform .22s ease}.row:hover,.row:focus-visible{transform:translateX(22px)}
-.stand{transition:transform .22s ease}.stand:hover{transform:translateY(-18px)}.stand.on:hover{transform:translateY(-26px)}
+.stand{transition:transform .22s ease}.stand:hover{transform:translateY(-18px)}
 @media (prefers-reduced-motion:reduce){.pull,.row,.stand{transition:none}}
 @media (max-width:1240px){.wide2{display:none}}@media (max-width:760px){.wide{display:none!important}}
 
-.stand{display:block;flex:none;position:relative;transition:transform .22s ease}.stand.on{transform:translateY(-26px)}
+.stand{display:block;flex:none;position:relative;transition:transform .22s ease}
 html{scroll-behavior:smooth}img{max-width:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stand{transition:none}}
 
@@ -24,3 +24,21 @@ html{scroll-behavior:smooth}img{max-width:100%}
 .reel::before{content:"NEW\A REEL";white-space:pre;position:absolute;z-index:2;right:-14px;top:-44px;width:104px;height:104px;box-sizing:border-box;padding-top:25px;border:3px solid #FFFFFF;border-radius:50%;background:#D72620;color:#FFFFFF;font:700 24px/1.02 Oswald,Impact,sans-serif;text-align:center;transform:rotate(10deg);pointer-events:none}
 .reel::after{content:"";position:absolute;z-index:2;left:50%;top:85%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:#FFC71C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 92'%3E%3Cpath d='M36 26L68 46L36 66Z' fill='%231B140A'/%3E%3C/svg%3E") center/100% no-repeat;pointer-events:none}
 @media (max-width:760px){.bk{display:none}}
+
+/* Bookshelf: the clicked book lifts and its year and title show. No script needed. */
+.mem{display:none;scroll-margin-top:60vh}
+.mem:target{display:block}
+#shelf:not(:has(.mem:target)) #y1984{display:block}
+#shelf:not(:has(.mem:target)) a.stand[href$="#y1984"]{transform:translateY(-26px)}
+#shelf:has(#y1971:target) a.stand[href$="#y1971"]{transform:translateY(-26px)}
+#shelf:has(#y1977:target) a.stand[href$="#y1977"]{transform:translateY(-26px)}
+#shelf:has(#y1984:target) a.stand[href$="#y1984"]{transform:translateY(-26px)}
+#shelf:has(#y1988:target) a.stand[href$="#y1988"]{transform:translateY(-26px)}
+#shelf:has(#y1990:target) a.stand[href$="#y1990"]{transform:translateY(-26px)}
+#shelf:has(#y1991:target) a.stand[href$="#y1991"]{transform:translateY(-26px)}
+#shelf:has(#y1992:target) a.stand[href$="#y1992"]{transform:translateY(-26px)}
+#shelf:has(#y1997:target) a.stand[href$="#y1997"]{transform:translateY(-26px)}
+#shelf:has(#y1998:target) a.stand[href$="#y1998"]{transform:translateY(-26px)}
+#shelf:has(#y2001:target) a.stand[href$="#y2001"]{transform:translateY(-26px)}
+#shelf:has(#y2001b:target) a.stand[href$="#y2001b"]{transform:translateY(-26px)}
+#shelf:has(#y2019:target) a.stand[href$="#y2019"]{transform:translateY(-26px)}
