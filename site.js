@@ -1,7 +1,17 @@
-document.addEventListener('click',function(e){
-var b=e.target.closest('.stand');if(!b)return;e.preventDefault();
-document.querySelectorAll('.stand').forEach(function(x){x.classList.toggle('on',x===b)});
-var alt=(b.querySelector('img')||{}).alt||'';var y=b.dataset.year||alt.slice(0,4);var p=b.dataset.place||alt.slice(5);
-var a=document.querySelector('.lgo-year'),c=document.querySelector('.lgo-place');if(a)a.textContent=y;if(c)c.textContent=p;
-});
-document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault()})});
+/* Bookshelf: click a book to show its year and title. */
+(function () {
+  function pick(e) {
+    var link = e.target.closest && e.target.closest('a.stand');
+    if (!link) return;
+    e.preventDefault();
+    e.stopPropagation();
+    document.querySelectorAll('a.stand').forEach(function (x) { x.classList.toggle('on', x === link); });
+    var img = link.querySelector('img');
+    var alt = img ? img.alt : '';
+    var year = document.querySelector('.lgo-year');
+    var place = document.querySelector('.lgo-place');
+    if (year) year.textContent = alt.slice(0, 4);
+    if (place) place.textContent = alt.slice(5);
+  }
+  document.addEventListener('click', pick, true);
+})();

@@ -13,3 +13,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #2A16
 .stand{display:block;flex:none;position:relative;transition:transform .22s ease}.stand.on{transform:translateY(-26px)}
 html{scroll-behavior:smooth}img{max-width:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stand{transition:none}}
+
+.hero-shelf{display:flex;align-items:flex-end;gap:2px;flex:none;margin:0}
+.hero-shelf figure{margin:0}
+.bk{flex:none;margin:0}
+.bk img{display:block;width:auto!important;max-width:none!important}
+.bk1 img{height:506px!important}.bk2 img{height:488px!important}.bk3 img{height:470px!important}.bk4 img{height:458px!important}
+.reel{position:relative;flex:none;width:338px;height:600px;margin:0 4px}
+.reel img{display:block;width:338px!important;height:600px!important;max-width:none!important;object-fit:cover;object-position:50% 0}
+.reel::before{content:"NEW\A REEL";white-space:pre;position:absolute;z-index:2;right:-14px;top:-44px;width:104px;height:104px;box-sizing:border-box;padding-top:25px;border:3px solid #FFFFFF;border-radius:50%;background:#D72620;color:#FFFFFF;font:700 24px/1.02 Oswald,Impact,sans-serif;text-align:center;transform:rotate(10deg);pointer-events:none}
+.reel::after{content:"";position:absolute;z-index:2;left:50%;top:85%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:#FFC71C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 92'%3E%3Cpath d='M36 26L68 46L36 66Z' fill='%231B140A'/%3E%3C/svg%3E") center/100% no-repeat;pointer-events:none}
+@media (max-width:760px){.bk{display:none}}
